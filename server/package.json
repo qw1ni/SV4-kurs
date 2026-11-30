@@ -4,7 +4,7 @@
   "private": true,
   "description": "Backend (Node.js + Express + Prisma) для платформы штатного расписания",
   "author": "Петров М. А.",
-  "license": "SEE LICENSE IN ../LICENSE",
+  "license": "eula",
   "main": "dist/index.js",
   "scripts": {
     "dev": "tsx watch src/index.ts",
